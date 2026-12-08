@@ -1,0 +1,14 @@
+<idea-plugin>
+    <id>ru.alferov.commitreminder</id>
+    <name>Commit Reminder</name>
+    <vendor>Алферов Ярослав Васильевич</vendor>
+    <description><![CDATA[Commit Reminder reminds you to commit new text files and saved added lines.
+    Напоминания о новых файлах и добавленных строках с настройками проекта.]]></description>
+    <depends>com.intellij.modules.platform</depends>
+    <depends>Git4Idea</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <postStartupActivity implementation="ru.alferov.commitreminder.ReminderStartupActivity"/>
+        <projectConfigurable id="commitReminder" displayName="Commit Reminder" instance="ru.alferov.commitreminder.ReminderConfigurable"/>
+        <notificationGroup id="Commit Reminder" displayType="BALLOON" isLogByDefault="true"/>
+    </extensions>
+</idea-plugin>
